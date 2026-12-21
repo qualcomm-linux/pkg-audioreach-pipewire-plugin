@@ -1,8 +1,25 @@
-audioreach-pipewire-plugin (1.1.0-0qli1~bpo13+2~) UNRELEASED; urgency=medium
+audioreach-pipewire-plugin (1.1.1-0qli1~bpo13+1~) UNRELEASED; urgency=medium
 
   * Unreleased changes
 
  -- Debusine Action Bot <noreply@bot.invalid>  Thu, 26 Nov 2026 11:33:27 +0000
+
+audioreach-pipewire-plugin (1.1.1-0qli1) forky; urgency=medium
+
+  [ GitHub Service Bot ]
+  * New upstream release 1.1.1
+
+  [ ffrancis ]
+  * d/patches: Refresh for v1.1.1.
+    - Refresh 0001 for the added SPF_CFLAGS
+    - Refresh 0002 for the new nodes in pw-pal-plugin.conf, which is renamed
+      to pw-audioreach-plugin.conf.
+
+  [ Lukas Märdian ]
+  * d/control: Add audioreach-spf-dev build-dep.
+  * d/control: Add versioned dep on ar-pal-plugins for TinyCompress plugin.
+
+ -- Debusine Action Bot <noreply@bot.invalid>  Mon, 21 Dec 2026 12:38:48 +0000
 
 audioreach-pipewire-plugin (1.1.0-0qli1~bpo13+1) trixie; urgency=medium
 

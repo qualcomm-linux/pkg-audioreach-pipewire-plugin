@@ -6,6 +6,7 @@ Uploaders:
  Lukas Märdian <lukas.maerdian@oss.qualcomm.com>,
 Build-Depends:
  debhelper-compat (= 13),
+ audioreach-spf-dev (>= 1.1.1),
  audioreach-vui-intf-dev,
  libagm-dev,
  libaudioreach-pal-dev,
@@ -25,7 +26,7 @@ Depends:
  audioreach-calibration-data,
  audioreach-conf,
  audioreach-pal,
- audioreach-pal-plugins,
+ audioreach-pal-plugins (>= 2.2.1~),
  libagm-tinyalsa-plugins,
  pipewire,
  wireplumber,
