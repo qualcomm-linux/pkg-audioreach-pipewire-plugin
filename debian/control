@@ -26,7 +26,7 @@ Depends:
  audioreach-calibration-data,
  audioreach-conf,
  audioreach-pal,
- audioreach-pal-plugins,
+ audioreach-pal-plugins (>= 2.2.1~),
  libagm-tinyalsa-plugins,
  pipewire,
  wireplumber,
