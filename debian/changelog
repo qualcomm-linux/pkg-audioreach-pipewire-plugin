@@ -1,8 +1,8 @@
 audioreach-pipewire-plugin (1.1.1-0qli1~bpo13+1~) UNRELEASED; urgency=medium
 
-  * Unreleased changes
+  * Rebuild for trixie.
 
- -- Debusine Action Bot <noreply@bot.invalid>  Thu, 26 Nov 2026 11:33:27 +0000
+ -- Lukas Märdian <lukas.maerdian@oss.qualcomm.com>  Mon, 21 Dec 2026 13:48:43 +0100
 
 audioreach-pipewire-plugin (1.1.1-0qli1) forky; urgency=medium
 
